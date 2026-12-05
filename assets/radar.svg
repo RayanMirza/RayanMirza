@@ -66,18 +66,29 @@
     </g>
 
     
-    <circle cx="341.90222851916496" cy="313.99542071097403" r="3"
+    <circle cx="378.7651862625828" cy="310.46906451386565" r="3"
       fill="#ff405f" opacity="0.25">
       <animate
         attributeName="opacity"
         values="0.25;1;0.25;0.25"
         keyTimes="0;0.04;0.35;1"
-        begin="5.836065573770492s"
+        begin="5.814207650273224s"
         dur="8s"
         repeatCount="indefinite"/>
     </circle>
   
-    <circle cx="370.2385978841179" cy="306.17403697013174" r="4.23606797749979"
+    <circle cx="407.19153084957037" cy="304.05400653634325" r="4.23606797749979"
+      fill="#ff405f" opacity="0.25">
+      <animate
+        attributeName="opacity"
+        values="0.25;1;0.25;0.25"
+        keyTimes="0;0.04;0.35;1"
+        begin="5.879781420765028s"
+        dur="8s"
+        repeatCount="indefinite"/>
+    </circle>
+  
+    <circle cx="370.2385978841179" cy="306.17403697013174" r="3"
       fill="#ff405f" opacity="0.25">
       <animate
         attributeName="opacity"
@@ -88,51 +99,51 @@
         repeatCount="indefinite"/>
     </circle>
   
-    <circle cx="333.21113433201344" cy="307.025728146249" r="3"
+    <circle cx="304.4174853839807" cy="268.2709685291761" r="3"
       fill="#ff405f" opacity="0.25">
       <animate
         attributeName="opacity"
         values="0.25;1;0.25;0.25"
         keyTimes="0;0.04;0.35;1"
-        begin="5.923497267759563s"
+        begin="6.273224043715847s"
         dur="8s"
         repeatCount="indefinite"/>
     </circle>
   
-    <circle cx="405.2298388097824" cy="289.4343638619374" r="3"
+    <circle cx="371.88514827162106" cy="222.5527925651714" r="3.414213562373095"
       fill="#ff405f" opacity="0.25">
       <animate
         attributeName="opacity"
         values="0.25;1;0.25;0.25"
         keyTimes="0;0.04;0.35;1"
-        begin="6.295081967213115s"
+        begin="6.994535519125683s"
         dur="8s"
         repeatCount="indefinite"/>
     </circle>
   
-    <circle cx="347.4022092493475" cy="194.72562831778419" r="3.414213562373095"
+    <circle cx="441.9068685799095" cy="266.97726201816175" r="3.414213562373095"
       fill="#ff405f" opacity="0.25">
       <animate
         attributeName="opacity"
         values="0.25;1;0.25;0.25"
         keyTimes="0;0.04;0.35;1"
-        begin="7.016393442622951s"
+        begin="7.693989071038251s"
         dur="8s"
         repeatCount="indefinite"/>
     </circle>
   
-    <circle cx="434.28590480884725" cy="230.76079714263466" r="3.414213562373095"
+    <circle cx="422.7808080116061" cy="157.57768578098813" r="3.414213562373095"
       fill="#ff405f" opacity="0.25">
       <animate
         attributeName="opacity"
         values="0.25;1;0.25;0.25"
         keyTimes="0;0.04;0.35;1"
-        begin="7.715846994535519s"
+        begin="7.759562841530054s"
         dur="8s"
         repeatCount="indefinite"/>
     </circle>
   
-    <circle cx="442.82515078453554" cy="258.6173763671834" r="3.414213562373095"
+    <circle cx="442.82515078453554" cy="258.6173763671834" r="4.449489742783178"
       fill="#ff405f" opacity="0.25">
       <animate
         attributeName="opacity"
@@ -143,24 +154,13 @@
         repeatCount="indefinite"/>
     </circle>
   
-    <circle cx="437.8426444403791" cy="221.94105620880492" r="4.449489742783178"
+    <circle cx="441.71192048197423" cy="139.21347152854227" r="4.23606797749979"
       fill="#ff405f" opacity="0.25">
       <animate
         attributeName="opacity"
         values="0.25;1;0.25;0.25"
         keyTimes="0;0.04;0.35;1"
-        begin="7.80327868852459s"
-        dur="8s"
-        repeatCount="indefinite"/>
-    </circle>
-  
-    <circle cx="448.0089991702319" cy="242.03418321376068" r="4.23606797749979"
-      fill="#ff405f" opacity="0.25">
-      <animate
-        attributeName="opacity"
-        values="0.25;1;0.25;0.25"
-        keyTimes="0;0.04;0.35;1"
-        begin="7.956284153005464s"
+        begin="7.934426229508197s"
         dur="8s"
         repeatCount="indefinite"/>
     </circle>
@@ -199,16 +199,6 @@
       ANNUAL CONTRIBUTION MAP
     </text>
 
-    
-      <rect
-        x="53"
-        y="600"
-        width="11"
-        height="11"
-        rx="2"
-        fill="#21151d">
-        <title>2025-12-04: 0 contributions</title>
-      </rect>
     
       <rect
         x="53"
@@ -3860,6 +3850,16 @@
         <title>2026-12-04: 0 contributions</title>
       </rect>
     
+      <rect
+        x="833"
+        y="630"
+        width="11"
+        height="11"
+        rx="2"
+        fill="#21151d">
+        <title>2026-12-05: 0 contributions</title>
+      </rect>
+    
 
     <path d="M25 660H875" stroke="#602032"/>
 
@@ -3869,7 +3869,7 @@
 
     <text x="875" y="682" fill="#ff405f"
       font-size="12" text-anchor="end">
-      SCAN COMPLETE // 2026-12-04
+      SCAN COMPLETE // 2026-12-05
     </text>
 
   </g>
